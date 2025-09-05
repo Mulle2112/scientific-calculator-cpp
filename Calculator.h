@@ -1,0 +1,23 @@
+#ifndef CALCULATOR_H
+#define CALCULATOR_H
+
+class Calculator {
+public:
+    void showMenu();
+    void performOperation(int choice);
+
+private:
+    double add(double a, double b);
+    double subtract(double a, double b);
+    double multiply(double a, double b);
+    double divide(double a, double b);
+    long long factorial(int n);
+    double power(double base, int exp);
+    double sqrt(double num);
+    double log(double x);
+    double sin(double x);
+    double cos(double x);
+    double tan(double x);
+};
+
+#endif
